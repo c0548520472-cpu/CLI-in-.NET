@@ -1,0 +1,7 @@
+﻿bundle
+--language all
+--output "p.txt"
+--sort name
+--note
+--remove-empty-lines
+--author "כן"
